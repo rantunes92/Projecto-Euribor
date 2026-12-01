@@ -228,6 +228,12 @@ print(MediaEuribor)
 ValorRemanescente=188972.28
 PrestacaoFaltam=416
 
+Dez26=[3.050]
+MediaEuribor=round(np.mean(Dez26), 3)
+print(MediaEuribor)
+ValorRemanescente=188972.28
+PrestacaoFaltam=415
+
 print(f"Valor flag", ValorFlag)
 #CalcularPrestacaoMensal(ValorRemanescente, 1.2, MediaEuribor, PrestacaoFaltam)
 #CalculadoraPrestacaoAmor(ValorRemanescente, 775.17, 5000)
