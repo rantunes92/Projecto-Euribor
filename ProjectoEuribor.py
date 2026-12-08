@@ -228,7 +228,7 @@ print(MediaEuribor)
 ValorRemanescente=188972.28
 PrestacaoFaltam=416
 
-Dez26=[3.050, 3.056, 3.105, 3.134, 3.136]
+Dez26=[3.050, 3.056, 3.105, 3.134, 3.136, 3.108]
 MediaEuribor=round(np.mean(Dez26), 3)
 print(MediaEuribor)
 ValorRemanescente=188972.28
